@@ -1,6 +1,7 @@
 .git
 .wrangler
 node_modules
+src
 wrangler.jsonc
 wrangler.toml
 package.json

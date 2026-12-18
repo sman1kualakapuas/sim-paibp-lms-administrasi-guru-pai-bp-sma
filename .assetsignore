@@ -1,0 +1,9 @@
+.git
+.wrangler
+node_modules
+wrangler.jsonc
+wrangler.toml
+package.json
+package-lock.json
+README.md
+.assetsignore
